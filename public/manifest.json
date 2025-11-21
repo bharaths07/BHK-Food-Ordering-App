@@ -1,0 +1,16 @@
+{
+  "name": "BHK – Bengaluru Hot Kitchen",
+  "short_name": "BHK",
+  "icons": [
+    {
+      "src": "/BHK.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/BHK.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
